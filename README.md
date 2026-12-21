@@ -1,3 +1,10 @@
+> [!NOTE]
+> **This project is archived.** 👋
+>
+> Hooks was built for [Voyager](https://github.com/thedevdojo/voyager), and with Voyager now archived, we're retiring Hooks along with it. The code stays here, read-only, for anyone who wants to look back or fork it.
+>
+> A big thank you to everyone who used it, reported issues and contributed over the years. 💛
+
 ![Voyager Hooks](https://raw.githubusercontent.com/larapack/voyager-hooks/master/logo.png)
 
 <p align="center">
